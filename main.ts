@@ -1,3 +1,4 @@
+// Guard: gram amounts must sum exactly to the 30.00 g batch.
 // Kitchen Perfumery: an original inspired-by J'adore recipe for one small
 // 30.00 g bottle at 15% concentrate strength. The formula below is built
 // from the fragrance's public notes only; it is not the proprietary blend.
